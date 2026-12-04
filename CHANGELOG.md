@@ -6,6 +6,12 @@ and this workspace adheres to [Semantic Versioning](https://semver.org/spec/v2.0
 
 ## Unreleased
 
+### Fixed
+
+- Support LRZ wallet crates with optional unified spending-key components and
+  caller-declared summary spend authority. NU8 remains inactive on LRZ regtest
+  and unsupported for voting snapshots.
+
 ## v5.3.0
 
 Version 5.3.0 moves the wallet facade from `zakura-wallet-lib 0.1.0-rc9.2` to
